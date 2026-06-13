@@ -94,15 +94,7 @@ export default function Technology() {
                 className="w-full max-w-5xl mx-auto rounded-2xl shadow-lg"
               />
             </div>
-            <div className='relative top-10 '>
-                       <Image 
-                          src="/images/IMG-92.png"   // <-- your image in public/images
-                          alt="Microscope Icon"
-                          width={78} 
-                          height={48} 
-                          className="w-full max-w-5xl mx-auto rounded-2xl shadow-lg"
-                        />
-            </div>
+            
 
           </div>
         </div>
